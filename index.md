@@ -34,10 +34,5 @@ used in order-to-cash collections and applies it to the turnout-analysis
 findings above: which Durham precincts should a registration/turnout
 campaign prioritize first, and why.
 
-### 💵 [AR Aging & Collections Prioritizer](https://github.com/gnikrj/portfolio/tree/main/projects/ar-collections-prioritizer)
-A synthetic order-to-cash dataset — DSO, aging buckets, and a scoring model
-for which accounts to chase first. The finance-side counterpart to the
-prioritization model above.
-
 ---
 *More projects in progress — see each project's README for status and next steps.*
