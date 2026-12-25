@@ -1,6 +1,6 @@
 """
 Apply the same account-prioritization scoring logic used in
-ar-collections-prioritizer (dollar/impact x urgency x history x risk) to
+order-to-cash collections (dollar/impact x urgency x history x risk) to
 Durham precinct-level voter data from durham-voter-turnout-analysis, to
 rank precincts for registration/turnout outreach.
 

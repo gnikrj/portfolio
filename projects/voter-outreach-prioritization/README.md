@@ -8,8 +8,7 @@ the top.
 
 This project applies that exact structure to the findings from
 [**Durham County Voter Registration & Turnout Analysis**](../durham-voter-turnout-analysis/),
-using the same weight shape as
-[**AR Aging & Collections Prioritizer**](../ar-collections-prioritizer/):
+using the same weights I'd use to rank overdue customer accounts:
 
 | | O2C collections | Voter outreach | Weight |
 |---|---|---|---|
