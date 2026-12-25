@@ -90,8 +90,7 @@ Not every precinct loses the same share of its electorate between a
 general and a municipal election — some precincts hold onto a much larger
 share of their general-election voters for municipal races than others.
 Combined with finding #3, this is exactly the kind of gap-plus-feasibility
-signal a prioritization model can rank on — see the companion project,
-[**A Prioritization Model for Voter Outreach**](../voter-outreach-prioritization/).
+signal a prioritization model can rank on.
 
 ## Reproducing this analysis
 
